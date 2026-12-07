@@ -424,13 +424,16 @@ html[data-lang="ro"] .page-invite .lang [data-set-lang="ro"] {
   color: #fffaf3;
 }
 
-.who {
+.who,
+.after {
   margin: 1.35rem auto 0;
   max-width: 24rem;
   font-size: 1.15rem;
   line-height: 1.45;
   color: #fffaf3;
 }
+
+.after { margin-top: 0.75rem; }
 
 .follow {
   margin: 1.35rem 0 0;
