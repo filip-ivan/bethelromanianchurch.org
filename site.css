@@ -314,12 +314,29 @@ h1 {
 }
 
 .address a {
+  display: inline-block;
   color: inherit;
   text-decoration: none;
+}
+
+.address .street {
   border-bottom: 1px solid rgba(141, 104, 64, 0.55);
 }
 
-.address a:hover { color: var(--gold); }
+.address a:hover .street { color: var(--gold); }
+
+.directions {
+  display: block;
+  margin-top: 0.55rem;
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #3f2a1c;
+}
+
+.address a:hover .directions { color: #241c16; }
 
 .map {
   margin: 1.15rem auto 0;
