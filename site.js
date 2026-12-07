@@ -32,21 +32,37 @@
 
   apply(document.documentElement.dataset.lang === "ro" ? "ro" : "en");
 
-  function pageUrl() {
-    return location.href.split("#")[0].split("?")[0].replace(/index\.html$/, "");
+  var shareUrl = "https://bethelromanianchurch.org/";
+  var flyers = { en: null, ro: null };
+
+  function preloadFlyer(lang) {
+    var source = lang === "ro" ? "flyer-ro.jpg" : "flyer-en.jpg";
+    var name = lang === "ro" ? "invitatie-betel.jpg" : "bethel-invitation.jpg";
+    fetch(source).then(function (res) {
+      if (!res.ok) return null;
+      return res.blob();
+    }).then(function (blob) {
+      if (!blob) return;
+      flyers[lang] = new File([blob], name, { type: "image/jpeg" });
+    }).catch(function () {});
   }
+
+  preloadFlyer("en");
+  preloadFlyer("ro");
 
   function sharePayload() {
     var lang = document.documentElement.dataset.lang === "ro" ? "ro" : "en";
     if (lang === "ro") {
       return {
+        lang: lang,
         title: "O slujbă specială pentru nașterea lui Hristos",
-        text: "O slujbă specială pentru nașterea lui Hristos, vineri 25 decembrie, ora 17:00, la Modesto. Veniți să sărbătorim împreună."
+        text: "Sunteți invitați la Biserica Penticostală Română Betel din Modesto, la o slujbă specială pentru nașterea lui Hristos, vineri 25 decembrie, ora 17:00. Veniți să sărbătorim împreună. Mai multe detalii pe site: " + shareUrl
       };
     }
     return {
+      lang: lang,
       title: "A special service for the birth of Christ",
-      text: "A special service for the birth of Christ, Friday, December 25, at 5:00 p.m. in Modesto. Come and celebrate with us."
+      text: "You are invited to Bethel Romanian Church of God in Modesto for a special service for Christ’s birth, Friday, December 25, at 5:00 p.m. Come and celebrate with us. See the website for more details: " + shareUrl
     };
   }
 
@@ -60,25 +76,45 @@
       navigator.clipboard.writeText(url).then(function () {
         showCopied(button);
       }).catch(function () {
-        window.prompt(document.documentElement.dataset.lang === "ro" ? "Copiază acest link" : "Copy this link", url);
+        window.prompt(document.documentElement.dataset.lang === "ro" ? "Copiază invitația" : "Copy this invitation", url);
       });
       return;
     }
-    window.prompt(document.documentElement.dataset.lang === "ro" ? "Copiază acest link" : "Copy this link", url);
+    window.prompt(document.documentElement.dataset.lang === "ro" ? "Copiază invitația" : "Copy this invitation", url);
+  }
+
+  function shareText(payload, button) {
+    if (!navigator.share) {
+      copyLink(payload.text, button);
+      return;
+    }
+    navigator.share({ title: payload.title, text: payload.text }).catch(function (err) {
+      if (err && err.name === "AbortError") return;
+      copyLink(payload.text, button);
+    });
   }
 
   document.addEventListener("click", function (event) {
     var button = event.target.closest("[data-share]");
     if (!button) return;
     var payload = sharePayload();
-    var url = pageUrl();
-    if (navigator.share) {
-      navigator.share({ title: payload.title, text: payload.text, url: url }).catch(function (err) {
-        if (err && err.name === "AbortError") return;
-        copyLink(url, button);
-      });
+    var file = flyers[payload.lang];
+    var withFlyer = file && navigator.canShare && navigator.canShare({
+      files: [file],
+      title: payload.title,
+      text: payload.text
+    });
+    if (!withFlyer) {
+      shareText(payload, button);
       return;
     }
-    copyLink(url, button);
+    navigator.share({
+      files: [file],
+      title: payload.title,
+      text: payload.text
+    }).catch(function (err) {
+      if (err && err.name === "AbortError") return;
+      shareText(payload, button);
+    });
   });
 })();
