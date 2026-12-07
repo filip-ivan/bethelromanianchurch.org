@@ -336,80 +336,6 @@ h1 {
   border: 0;
 }
 
-.page-invite {
-  min-height: 100vh;
-  min-height: 100dvh;
-  color: #f6edd9;
-  background-color: #0c121c;
-  background-image:
-    radial-gradient(1.5px 1.5px at 12% 18%, rgba(255, 248, 230, 0.9) 50%, transparent 52%),
-    radial-gradient(1px 1px at 28% 64%, rgba(255, 248, 230, 0.45) 50%, transparent 52%),
-    radial-gradient(2px 2px at 78% 14%, rgba(255, 236, 196, 0.95) 50%, transparent 52%),
-    radial-gradient(1px 1px at 84% 42%, rgba(255, 248, 230, 0.4) 50%, transparent 52%),
-    radial-gradient(1.5px 1.5px at 90% 72%, rgba(255, 248, 230, 0.7) 50%, transparent 52%),
-    radial-gradient(1px 1px at 18% 84%, rgba(255, 248, 230, 0.55) 50%, transparent 52%),
-    radial-gradient(1px 1px at 46% 88%, rgba(255, 248, 230, 0.35) 50%, transparent 52%),
-    radial-gradient(2px 2px at 8% 40%, rgba(255, 248, 230, 0.65) 50%, transparent 52%),
-    radial-gradient(1px 1px at 64% 8%, rgba(255, 248, 230, 0.5) 50%, transparent 52%),
-    radial-gradient(1px 1px at 38% 28%, rgba(255, 248, 230, 0.35) 50%, transparent 52%),
-    radial-gradient(circle at 50% 16%, rgba(244, 214, 150, 0.08), transparent 16%),
-    radial-gradient(ellipse 110% 42% at 50% 118%, rgba(132, 46, 28, 0.5), transparent 58%),
-    linear-gradient(180deg, #0c121c 0%, #141b28 46%, #1a120f 100%);
-  background-repeat: no-repeat;
-}
-
-.page-invite::before {
-  content: "";
-  position: fixed;
-  inset: 0.7rem;
-  border: 1px solid rgba(255, 236, 196, 0.95);
-  box-shadow:
-    0 0 10px rgba(255, 226, 160, 0.95),
-    0 0 28px rgba(228, 194, 122, 0.75),
-    0 0 70px rgba(228, 194, 122, 0.45),
-    inset 0 0 22px rgba(255, 220, 150, 0.45),
-    inset 0 0 80px rgba(228, 194, 122, 0.18);
-  pointer-events: none;
-  z-index: 3;
-}
-
-.page-invite a:focus-visible,
-.page-invite button:focus-visible {
-  outline-color: #e4c27a;
-}
-
-.page-invite .bar {
-  width: min(40rem, 100%);
-  margin: 0 auto;
-  padding: 0.85rem 1.25rem 0;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 1rem;
-}
-
-.page-invite .lang { color: #fff8ee; }
-.page-invite .lang button { color: #fff8ee; }
-
-html[data-lang="en"] .page-invite .lang [data-set-lang="en"],
-html[data-lang="ro"] .page-invite .lang [data-set-lang="ro"] {
-  color: #ffffff;
-}
-
-.back {
-  font-family: var(--sans);
-  font-size: 0.78rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: #fff6e4;
-  text-decoration: none;
-  min-height: 2.75rem;
-  display: inline-flex;
-  align-items: center;
-}
-
-.back:hover { color: #f6edd9; }
-
 .invitation {
   width: min(40rem, 100%);
   margin: 0 auto;
@@ -520,36 +446,17 @@ html[data-lang="ro"] .page-invite .lang [data-set-lang="ro"] {
   color: #fff6e4;
 }
 
-.page-invite .address {
-  margin-top: 1.75rem;
-  font-size: 1.05rem;
-}
-
-.page-invite .address a {
-  color: #f6edd9;
-  border-bottom-color: rgba(228, 194, 122, 0.65);
-}
-
-.page-invite .address a:hover { color: #ffffff; }
-
-.church-name {
-  display: block;
-  margin-bottom: 0.2rem;
-}
-
 @media (max-width: 640px) {
   .hero .lang {
     top: 0.85rem;
     right: 0.95rem;
   }
 
-  .hero::before,
-  .page-invite::before { inset: 0.45rem; }
+  .hero::before { inset: 0.45rem; }
 }
 
 @media (max-width: 520px) {
   .hours { font-size: 0.98rem; }
-  .page-invite::before { inset: 0.4rem; }
   .kicker {
     max-width: calc(100% - 0.25rem);
     font-size: 0.68rem;
