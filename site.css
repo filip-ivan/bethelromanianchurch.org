@@ -372,11 +372,13 @@ html[data-lang="ro"] .page-invite .lang [data-set-lang="ro"] {
 }
 
 .kicker {
-  margin: 0;
+  max-width: 18rem;
+  margin: 0 auto;
   font-family: var(--sans);
   font-size: 0.75rem;
   font-weight: 650;
-  letter-spacing: 0.22em;
+  letter-spacing: 0.16em;
+  line-height: 1.5;
   text-transform: uppercase;
   color: #fff6e4;
 }
