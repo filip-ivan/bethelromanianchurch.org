@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Bethel Romanian Church of God — Modesto</title>
-  <meta name="description" content="Bethel Romanian Church of God in Modesto, California. This website is under construction.">
+  <meta name="description" content="Bethel Romanian Church of God, 3105 Carver Road, Modesto, California. This website is under construction.">
   <meta name="theme-color" content="#f4efe6">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <style>
@@ -19,11 +19,10 @@
 
     * { box-sizing: border-box; }
 
-    html, body { height: 100%; }
-
     body {
       margin: 0;
-      min-height: 100%;
+      min-height: 100vh;
+      min-height: 100dvh;
       display: grid;
       place-items: center;
       padding: 1.5rem;
@@ -86,6 +85,43 @@
       font-style: italic;
       font-size: 1.05rem;
     }
+
+    .address {
+      margin: 1.65rem 0 0;
+      font-style: normal;
+      font-size: 1.08rem;
+      line-height: 1.45;
+    }
+
+    .address a {
+      color: inherit;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(141, 104, 64, 0.55);
+    }
+
+    .address a:hover {
+      color: var(--gold);
+    }
+
+    .address a:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 4px;
+    }
+
+    .map {
+      margin: 1.5rem auto 0;
+      width: min(100%, 26rem);
+      aspect-ratio: 16 / 10;
+      border: 1px solid var(--line);
+      background: #efeae1;
+    }
+
+    .map iframe {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
   </style>
 </head>
 <body>
@@ -98,6 +134,18 @@
     <div class="rule" aria-hidden="true"></div>
     <p class="status">This website is under construction.</p>
     <p class="ro" lang="ro">Acest site este în construcție.</p>
+    <address class="address">
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Bethel+Romanian+Church+of+God%2C+3105+Carver+Road%2C+Modesto%2C+CA+95350">3105 Carver Road<br>Modesto, CA 95350</a>
+    </address>
+    <div class="map">
+      <iframe
+        title="Map showing Bethel Romanian Church of God at 3105 Carver Road, Modesto"
+        src="https://maps.google.com/maps?q=Bethel%20Romanian%20Church%20of%20God%2C%203105%20Carver%20Road%2C%20Modesto%2C%20CA%2095350&amp;z=16&amp;output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        allowfullscreen>
+      </iframe>
+    </div>
   </main>
 </body>
 </html>
