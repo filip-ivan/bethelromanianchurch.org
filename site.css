@@ -216,6 +216,13 @@ h1 {
   font-size: 1.35rem;
 }
 
+.weekly-invite {
+  margin: 0 0 0.85rem;
+  font-size: 1.15rem;
+  line-height: 1.4;
+  color: var(--ink);
+}
+
 .meet {
   display: grid;
   grid-template-columns: 1fr auto;
