@@ -425,15 +425,25 @@ html[data-lang="ro"] .page-invite .lang [data-set-lang="ro"] {
 }
 
 .kicker {
-  max-width: 18rem;
-  margin: 0 auto;
+  max-width: 22rem;
+  margin: 0.2rem auto 0;
   font-family: var(--sans);
-  font-size: 0.75rem;
+  font-size: 0.78rem;
   font-weight: 650;
-  letter-spacing: 0.16em;
-  line-height: 1.5;
+  letter-spacing: 0.14em;
+  line-height: 1.45;
   text-transform: uppercase;
   color: #fff6e4;
+}
+
+.kicker .en,
+.kicker .ro {
+  display: block;
+}
+
+.kicker .place {
+  display: block;
+  margin-top: 0.28rem;
 }
 
 .num {
@@ -540,4 +550,9 @@ html[data-lang="ro"] .page-invite .lang [data-set-lang="ro"] {
 @media (max-width: 520px) {
   .hours { font-size: 0.98rem; }
   .page-invite::before { inset: 0.4rem; }
+  .kicker {
+    max-width: calc(100% - 0.25rem);
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+  }
 }
