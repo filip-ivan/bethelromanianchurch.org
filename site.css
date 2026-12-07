@@ -127,8 +127,11 @@ html[data-lang="ro"] .hero .lang [data-set-lang="ro"] {
 .down {
   display: inline-block;
   align-self: center;
+  max-width: calc(100% - 2.75rem);
   margin-top: 1.5rem;
   color: #fffaf3;
+  line-height: 1.45;
+  text-align: center;
   font-family: var(--sans);
   font-size: 0.78rem;
   font-weight: 650;
