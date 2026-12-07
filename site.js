@@ -56,13 +56,13 @@
       return {
         lang: lang,
         title: "O slujbă specială pentru nașterea lui Hristos",
-        text: "Sunteți invitați la Biserica Penticostală Română Betel din Modesto, la o slujbă specială pentru nașterea lui Hristos, vineri 25 decembrie, ora 17:00. Veniți să sărbătorim împreună. Mai multe detalii pe site: " + shareUrl
+        text: "Sunteți invitați la Biserica Penticostală Română Betel din Modesto, la o slujbă specială pentru nașterea lui Hristos, vineri 25 decembrie, ora 17:00. Veniți să ne închinăm Domnului împreună. Mai multe detalii pe site: " + shareUrl
       };
     }
     return {
       lang: lang,
       title: "A special service for the birth of Christ",
-      text: "You are invited to Bethel Romanian Church of God in Modesto for a special service for Christ’s birth, Friday, December 25, at 5:00 p.m. Come and celebrate with us. See the website for more details: " + shareUrl
+      text: "You are invited to Bethel Romanian Church of God in Modesto for a special service for Christ’s birth, Friday, December 25, at 5:00 p.m. Come and worship the Lord with us. See the website for more details: " + shareUrl
     };
   }
 
