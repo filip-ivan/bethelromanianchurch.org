@@ -1,151 +1,149 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bethel Romanian Church of God — Modesto</title>
-  <meta name="description" content="Bethel Romanian Church of God, 3105 Carver Road, Modesto, California. This website is under construction.">
-  <meta name="theme-color" content="#f4efe6">
+  <title data-en="Bethel Romanian Church of God — Modesto" data-ro="Biserica Penticostală Română Betel — Modesto">Bethel Romanian Church of God — Modesto</title>
+  <meta name="description" content="December 25 at 5:00 p.m. in Modesto: a night of Christian songs celebrating the birth of Jesus Christ. Bethel Romanian Church of God, 3105 Carver Road. More details to follow.">
+  <meta name="theme-color" content="#0c121c">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
   <style>
-    :root {
-      --paper: #f3eee4;
-      --card: #faf7f1;
-      --ink: #241c16;
-      --muted: #6d6256;
-      --gold: #8d6840;
-      --line: rgba(36, 28, 22, 0.12);
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      min-height: 100vh;
-      min-height: 100dvh;
-      display: grid;
-      place-items: center;
-      padding: 1.5rem;
-      color: var(--ink);
-      background:
-        radial-gradient(ellipse 70% 45% at 50% -10%, rgba(141, 104, 64, 0.16), transparent 60%),
-        var(--paper);
-      font-family: "Iowan Old Style", Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif;
-    }
-
-    main {
-      width: min(34rem, 100%);
-      text-align: center;
-      background: var(--card);
-      border: 1px solid var(--line);
-      padding: clamp(3rem, 8vw, 4.75rem) clamp(1.5rem, 5vw, 3rem);
-      box-shadow: 0 30px 70px rgba(70, 48, 24, 0.07);
-    }
-
-    .mark {
-      width: 1.35rem;
-      height: 1.85rem;
-      display: block;
-      margin: 0 auto 1.75rem;
-    }
-
-    .place {
-      margin: 0 0 1.15rem;
-      font-family: "Segoe UI", Candara, system-ui, sans-serif;
-      font-size: 0.72rem;
-      font-weight: 600;
-      letter-spacing: 0.24em;
-      text-transform: uppercase;
-      color: var(--gold);
-    }
-
-    h1 {
-      margin: 0;
-      font-weight: 500;
-      font-size: clamp(2.35rem, 7vw, 3.45rem);
-      line-height: 1.02;
-      letter-spacing: -0.02em;
-    }
-
-    .rule {
-      width: 3.25rem;
-      height: 1px;
-      margin: 1.85rem auto 1.6rem;
-      background: var(--gold);
-    }
-
-    .status {
-      margin: 0;
-      font-size: 1.2rem;
-    }
-
-    .ro {
-      margin: 0.45rem 0 0;
-      color: var(--muted);
-      font-style: italic;
-      font-size: 1.05rem;
-    }
-
-    .address {
-      margin: 1.65rem 0 0;
-      font-style: normal;
-      font-size: 1.08rem;
-      line-height: 1.45;
-    }
-
-    .address a {
-      color: inherit;
-      text-decoration: none;
-      border-bottom: 1px solid rgba(141, 104, 64, 0.55);
-    }
-
-    .address a:hover {
-      color: var(--gold);
-    }
-
-    .address a:focus-visible {
-      outline: 2px solid var(--gold);
-      outline-offset: 4px;
-    }
-
-    .map {
-      margin: 1.5rem auto 0;
-      width: min(100%, 26rem);
-      aspect-ratio: 16 / 10;
-      border: 1px solid var(--line);
-      background: #efeae1;
-    }
-
-    .map iframe {
-      display: block;
-      width: 100%;
-      height: 100%;
-      border: 0;
-    }
+    html[data-lang="en"] .ro { display: none; }
+    html[data-lang="ro"] .en { display: none; }
   </style>
+  <script>
+    (function () {
+      var lang = "en";
+      try {
+        var stored = localStorage.getItem("bethel-lang");
+        if (stored === "ro" || stored === "en") lang = stored;
+        else if ((navigator.language || "").toLowerCase().indexOf("ro") === 0) lang = "ro";
+      } catch (e) {}
+      document.documentElement.lang = lang;
+      document.documentElement.dataset.lang = lang;
+      var title = document.querySelector("title");
+      var next = title && title.getAttribute(lang === "ro" ? "data-ro" : "data-en");
+      if (next) title.textContent = next;
+    })();
+  </script>
 </head>
-<body>
-  <main>
-    <svg class="mark" viewBox="0 0 28 40" aria-hidden="true">
-      <path d="M14 2 v36 M4 12 h20" fill="none" stroke="#8d6840" stroke-width="1.4" stroke-linecap="square"/>
-    </svg>
-    <p class="place">Modesto, California</p>
-    <h1>Bethel Romanian<br>Church of God</h1>
-    <div class="rule" aria-hidden="true"></div>
-    <p class="status">This website is under construction.</p>
-    <p class="ro" lang="ro">Acest site este în construcție.</p>
+<body class="page-home">
+  <section class="hero" aria-labelledby="christmas-heading">
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-set-lang="en">English</button>
+      <button type="button" data-set-lang="ro">Română</button>
+    </div>
+
+    <div class="invitation">
+      <svg class="star" viewBox="0 0 120 120" aria-hidden="true">
+        <defs>
+          <radialGradient id="halo-home" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#fff6dc" stop-opacity="0.95"/>
+            <stop offset="42%" stop-color="#e4c27a" stop-opacity="0.28"/>
+            <stop offset="100%" stop-color="#e4c27a" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle cx="60" cy="60" r="58" fill="url(#halo-home)"/>
+        <path fill="#f4e2b0" d="M60 6 L67.2 50.2 L114 60 L67.2 69.8 L60 114 L52.8 69.8 L6 60 L52.8 50.2 Z"/>
+        <path fill="#fffaf0" d="M60 28 L64.2 55 L92 60 L64.2 65 L60 92 L55.8 65 L28 60 L55.8 55 Z"/>
+      </svg>
+      <p class="kicker">
+        <span class="en">Christmas in Modesto</span>
+        <span class="ro" lang="ro">Crăciun la Modesto</span>
+      </p>
+      <p class="num">25</p>
+      <p class="month">
+        <span class="en">December 2026</span>
+        <span class="ro" lang="ro">decembrie 2026</span>
+      </p>
+      <p class="clock">
+        <span class="en">5:00 p.m.</span>
+        <span class="ro" lang="ro">ora 17:00</span>
+      </p>
+      <h1 id="christmas-heading">
+        <span class="en">A night of Christian songs</span>
+        <span class="ro" lang="ro">O seară de cântări creștine</span>
+      </h1>
+      <p class="dedicated">
+        <span class="en">celebrating the birth of Jesus Christ</span>
+        <span class="ro" lang="ro">închinată nașterii Domnului Isus Hristos</span>
+      </p>
+      <p class="who">
+        <span class="en">The whole Romanian community is invited.</span>
+        <span class="ro" lang="ro">Întreaga comunitate românească este invitată.</span>
+      </p>
+      <p class="follow">
+        <span class="en">... More details to follow</span>
+        <span class="ro" lang="ro">... Mai multe detalii vor urma</span>
+      </p>
+      <p class="place-line">
+        <span class="en">Friday · Modesto</span>
+        <span class="ro" lang="ro">Vineri · Modesto</span>
+      </p>
+      <a class="down" href="#visit">
+        <span class="en">Service times and map</span>
+        <span class="ro" lang="ro">Program și hartă</span>
+      </a>
+    </div>
+  </section>
+
+  <div class="wrap" id="visit">
+    <h2 class="visit-name">
+      <span class="en">Bethel Romanian Church of God</span>
+      <span class="ro" lang="ro">Biserica Penticostală Română Betel</span>
+    </h2>
+    <p class="where">Modesto, California</p>
+    <section class="schedule" aria-labelledby="schedule-heading">
+      <h2 id="schedule-heading">
+        <span class="en">Weekly schedule</span>
+        <span class="ro" lang="ro">Program săptămânal</span>
+      </h2>
+      <article class="meet">
+        <p class="day">
+          <span class="en">Sunday</span>
+          <span class="ro" lang="ro">Duminică</span>
+        </p>
+        <p class="hours">
+          <span class="en">10:00 a.m. – 12:00 p.m.</span>
+          <span class="ro" lang="ro">10:00 – 12:00</span>
+        </p>
+        <p class="kind">
+          <span class="en">Sunday service</span>
+          <span class="ro" lang="ro">Serviciu divin</span>
+        </p>
+      </article>
+      <article class="meet">
+        <p class="day">
+          <span class="en">Thursday</span>
+          <span class="ro" lang="ro">Joi</span>
+        </p>
+        <p class="hours">
+          <span class="en">7:00 – 8:30 p.m.</span>
+          <span class="ro" lang="ro">19:00 – 20:30</span>
+        </p>
+        <p class="kind">
+          <span class="en">Prayer meeting</span>
+          <span class="ro" lang="ro">Seară de rugăciune</span>
+        </p>
+      </article>
+    </section>
+
     <address class="address">
       <a href="https://www.google.com/maps/search/?api=1&amp;query=Bethel+Romanian+Church+of+God%2C+3105+Carver+Road%2C+Modesto%2C+CA+95350">3105 Carver Road<br>Modesto, CA 95350</a>
     </address>
     <div class="map">
       <iframe
         title="Map showing Bethel Romanian Church of God at 3105 Carver Road, Modesto"
+        data-title-en="Map showing Bethel Romanian Church of God at 3105 Carver Road, Modesto"
+        data-title-ro="Hartă cu Biserica Penticostală Română Betel, 3105 Carver Road, Modesto"
         src="https://maps.google.com/maps?q=Bethel%20Romanian%20Church%20of%20God%2C%203105%20Carver%20Road%2C%20Modesto%2C%20CA%2095350&amp;z=16&amp;output=embed"
         loading="lazy"
         referrerpolicy="no-referrer-when-downgrade"
         allowfullscreen>
       </iframe>
     </div>
-  </main>
+  </div>
+  <script src="site.js"></script>
 </body>
 </html>

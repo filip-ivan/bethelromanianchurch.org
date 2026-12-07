@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-en="A night of Christian songs — December 25, Modesto" data-ro="O seară de cântări creștine — 25 decembrie, Modesto">A night of Christian songs — December 25, Modesto</title>
+  <meta name="description" content="December 25 at 5:00 p.m. in Modesto. Bethel Romanian Church of God invites the Romanian community to a night of Christian songs celebrating the birth of Jesus Christ. More details to follow.">
+  <meta name="theme-color" content="#0c121c">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+  <style>
+    html[data-lang="en"] .ro { display: none; }
+    html[data-lang="ro"] .en { display: none; }
+  </style>
+  <script>
+    (function () {
+      var lang = "en";
+      try {
+        var stored = localStorage.getItem("bethel-lang");
+        if (stored === "ro" || stored === "en") lang = stored;
+        else if ((navigator.language || "").toLowerCase().indexOf("ro") === 0) lang = "ro";
+      } catch (e) {}
+      document.documentElement.lang = lang;
+      document.documentElement.dataset.lang = lang;
+      var title = document.querySelector("title");
+      var next = title && title.getAttribute(lang === "ro" ? "data-ro" : "data-en");
+      if (next) title.textContent = next;
+    })();
+  </script>
+</head>
+<body class="page-invite">
+  <header class="bar">
+    <a class="back" href="index.html">
+      <span class="en">Home</span>
+      <span class="ro" lang="ro">Acasă</span>
+    </a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-set-lang="en">English</button>
+      <button type="button" data-set-lang="ro">Română</button>
+    </div>
+  </header>
+
+  <main class="invitation">
+    <svg class="star" viewBox="0 0 120 120" aria-hidden="true">
+      <defs>
+        <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#fff6dc" stop-opacity="0.95"/>
+          <stop offset="42%" stop-color="#e4c27a" stop-opacity="0.28"/>
+          <stop offset="100%" stop-color="#e4c27a" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <circle cx="60" cy="60" r="58" fill="url(#halo)"/>
+      <path fill="#f4e2b0" d="M60 6 L67.2 50.2 L114 60 L67.2 69.8 L60 114 L52.8 69.8 L6 60 L52.8 50.2 Z"/>
+      <path fill="#fffaf0" d="M60 28 L64.2 55 L92 60 L64.2 65 L60 92 L55.8 65 L28 60 L55.8 55 Z"/>
+    </svg>
+
+    <p class="kicker">
+      <span class="en">Announcement</span>
+      <span class="ro" lang="ro">Anunț</span>
+    </p>
+    <p class="num">25</p>
+    <p class="month">
+      <span class="en">December 2026</span>
+      <span class="ro" lang="ro">decembrie 2026</span>
+    </p>
+    <p class="clock">
+      <span class="en">5:00 p.m.</span>
+      <span class="ro" lang="ro">ora 17:00</span>
+    </p>
+    <p class="place-line">
+      <span class="en">Friday · Modesto, California</span>
+      <span class="ro" lang="ro">Vineri · Modesto, California</span>
+    </p>
+
+    <h1>
+      <span class="en">A night of Christian songs</span>
+      <span class="ro" lang="ro">O seară de cântări creștine</span>
+    </h1>
+    <p class="dedicated">
+      <span class="en">celebrating the birth of Jesus Christ</span>
+      <span class="ro" lang="ro">închinată nașterii Domnului Isus Hristos</span>
+    </p>
+    <p class="who">
+      <span class="en">The whole Romanian community is invited.</span>
+      <span class="ro" lang="ro">Întreaga comunitate românească este invitată.</span>
+    </p>
+    <p class="follow">
+      <span class="en">... More details to follow</span>
+      <span class="ro" lang="ro">... Mai multe detalii vor urma</span>
+    </p>
+
+    <address class="address">
+      <span class="church-name">
+        <span class="en">Bethel Romanian Church of God</span>
+        <span class="ro" lang="ro">Biserica Penticostală Română Betel</span>
+      </span>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Bethel+Romanian+Church+of+God%2C+3105+Carver+Road%2C+Modesto%2C+CA+95350">3105 Carver Road, Modesto, CA 95350</a>
+    </address>
+  </main>
+  <script src="site.js"></script>
+</body>
+</html>
