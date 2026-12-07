@@ -87,14 +87,29 @@ html[data-lang="ro"] .lang [data-set-lang="ro"] {
 .hero::before {
   content: "";
   position: absolute;
-  inset: 0.85rem;
-  border: 1px solid rgba(255, 228, 176, 0.7);
+  inset: 0.7rem;
+  border: 1px solid rgba(255, 236, 196, 0.95);
   box-shadow:
-    0 0 18px rgba(228, 194, 122, 0.55),
-    0 0 48px rgba(228, 194, 122, 0.28),
-    inset 0 0 32px rgba(228, 194, 122, 0.16);
+    0 0 10px rgba(255, 226, 160, 0.95),
+    0 0 28px rgba(228, 194, 122, 0.75),
+    0 0 70px rgba(228, 194, 122, 0.45),
+    inset 0 0 22px rgba(255, 220, 150, 0.45),
+    inset 0 0 80px rgba(228, 194, 122, 0.18);
   pointer-events: none;
   z-index: 2;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    linear-gradient(to right, rgba(228, 194, 122, 0.28), transparent 7.5rem),
+    linear-gradient(to left, rgba(228, 194, 122, 0.28), transparent 7.5rem),
+    linear-gradient(to bottom, rgba(228, 194, 122, 0.22), transparent 6rem),
+    linear-gradient(to top, rgba(228, 194, 122, 0.2), transparent 6.5rem);
 }
 
 .hero .lang {
@@ -310,12 +325,14 @@ h1 {
 .page-invite::before {
   content: "";
   position: fixed;
-  inset: 0.85rem;
-  border: 1px solid rgba(255, 228, 176, 0.7);
+  inset: 0.7rem;
+  border: 1px solid rgba(255, 236, 196, 0.95);
   box-shadow:
-    0 0 18px rgba(228, 194, 122, 0.55),
-    0 0 48px rgba(228, 194, 122, 0.28),
-    inset 0 0 32px rgba(228, 194, 122, 0.16);
+    0 0 10px rgba(255, 226, 160, 0.95),
+    0 0 28px rgba(228, 194, 122, 0.75),
+    0 0 70px rgba(228, 194, 122, 0.45),
+    inset 0 0 22px rgba(255, 220, 150, 0.45),
+    inset 0 0 80px rgba(228, 194, 122, 0.18);
   pointer-events: none;
   z-index: 3;
 }
