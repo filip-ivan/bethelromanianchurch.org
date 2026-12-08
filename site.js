@@ -55,14 +55,14 @@
     if (lang === "ro") {
       return {
         lang: lang,
-        title: "O slujbă specială pentru nașterea lui Hristos",
-        text: "Sunteți invitați la Biserica Penticostală Română Betel din Modesto, la o slujbă specială pentru nașterea lui Hristos, vineri 25 decembrie, ora 17:00. Veniți să ne închinăm Domnului împreună. Mai multe detalii pe site: " + shareUrl
+        title: "Seară de cântări creștine",
+        text: "Sunteți invitați la o seară de cântări creștine — o slujbă specială pentru nașterea lui Hristos — vineri 25 decembrie, ora 17:00, la Biserica Penticostală Română Betel, 3105 Carver Road, Modesto, CA 95350. Veniți pentru un timp de închinare și colinde. După slujbă va fi un timp de părtășie și o gustare. Mai multe detalii: " + shareUrl
       };
     }
     return {
       lang: lang,
-      title: "A special service for the birth of Christ",
-      text: "You are invited to Bethel Romanian Church of God in Modesto for a special service for Christ’s birth, Friday, December 25, at 5:00 p.m. Come and worship the Lord with us. See the website for more details: " + shareUrl
+      title: "Romanian United Christmas Concert",
+      text: "You are invited to the Romanian United Christmas Concert — a special service for Christ’s birth — Friday, December 25, at 5:00 p.m. at Bethel Romanian Church of God, 3105 Carver Road, Modesto, CA 95350. Join us for a time of worship and carols. After service, there will be a time of fellowship and refreshments. See the website for more details: " + shareUrl
     };
   }
 
