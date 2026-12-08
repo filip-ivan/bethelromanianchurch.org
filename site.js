@@ -32,7 +32,6 @@
 
   apply(document.documentElement.dataset.lang === "ro" ? "ro" : "en");
 
-  var shareUrl = "https://bethelromanianchurch.org/";
   var flyers = { en: null, ro: null };
 
   function preloadFlyer(lang) {
@@ -52,6 +51,7 @@
 
   function sharePayload() {
     var lang = document.documentElement.dataset.lang === "ro" ? "ro" : "en";
+    var shareUrl = "https://bethelromanianchurch.org/" + (lang === "ro" ? "?lang=ro" : "");
     if (lang === "ro") {
       return {
         lang: lang,
