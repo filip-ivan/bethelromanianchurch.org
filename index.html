@@ -29,9 +29,18 @@
     (function () {
       var lang = "en";
       try {
-        var stored = localStorage.getItem("bethel-lang");
-        if (stored === "ro" || stored === "en") lang = stored;
-        else if ((navigator.language || "").toLowerCase().indexOf("ro") === 0) lang = "ro";
+        var urlLang = "";
+        try {
+          var params = new URLSearchParams(window.location.search);
+          urlLang = params.get("lang");
+        } catch (e) {}
+        if (urlLang === "ro" || urlLang === "en") {
+          lang = urlLang;
+        } else {
+          var stored = localStorage.getItem("bethel-lang");
+          if (stored === "ro" || stored === "en") lang = stored;
+          else if ((navigator.language || "").toLowerCase().indexOf("ro") === 0) lang = "ro";
+        }
       } catch (e) {}
       document.documentElement.lang = lang;
       document.documentElement.dataset.lang = lang;
