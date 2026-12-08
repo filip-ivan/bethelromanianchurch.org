@@ -55,8 +55,8 @@
     if (lang === "ro") {
       return {
         lang: lang,
-        title: "Concert Unit Românesc de Crăciun",
-        text: "Sunteți invitați la Concertul Unit Românesc de Crăciun — o slujbă specială pentru nașterea lui Hristos — vineri 25 decembrie, ora 17:00, la Biserica Penticostală Română Betel, 3105 Carver Road, Modesto, CA 95350. Veniți pentru un timp de închinare și colinde. După slujbă va fi un timp de părtășie și o gustare. Mai multe detalii: " + shareUrl
+        title: "Seară de cântări creștine",
+        text: "Sunteți invitați la o seară de cântări creștine — o slujbă specială pentru nașterea lui Hristos — vineri 25 decembrie, ora 17:00, la Biserica Penticostală Română Betel, 3105 Carver Road, Modesto, CA 95350. Veniți pentru un timp de închinare și colinde. După slujbă va fi un timp de părtășie și o gustare. Mai multe detalii: " + shareUrl
       };
     }
     return {
