@@ -422,22 +422,29 @@ h1 {
 }
 
 .place-line {
-  margin-top: 0.35rem;
+  margin-top: 1.15rem;
   color: #fffaf3;
-  font-size: 1.15rem;
+  font-size: 1.08rem;
+  line-height: 1.45;
+}
+
+.place-line .en,
+.place-line .ro {
+  display: block;
 }
 
 .invitation h1 {
-  margin: 1.35rem 0 0;
-  font-size: clamp(2.35rem, 7vw, 3.55rem);
+  margin: 1.35rem auto 0;
+  font-size: clamp(2.05rem, 6.2vw, 3.15rem);
+  max-width: 26rem;
   color: #f8f1e2;
 }
 
 .dedicated {
   margin: 0.7rem auto 0;
-  max-width: 22rem;
+  max-width: 26rem;
   font-style: italic;
-  font-size: clamp(1.3rem, 3.4vw, 1.7rem);
+  font-size: clamp(1.25rem, 3.2vw, 1.6rem);
   line-height: 1.25;
   color: #fffaf3;
 }
