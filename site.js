@@ -52,8 +52,8 @@
     }
     return {
       lang: lang,
-      title: "Christmas Concert",
-      text: "You are invited to the Christmas Concert — a special service for Christ’s birth — Friday, December 25, at 5:00 p.m. at Bethel Romanian Church of God, 3105 Carver Road, Modesto, CA 95350. Join us for a time of worship and carols. After service, there will be a time of fellowship. See the website for more details: " + shareUrl
+      title: "Christmas Service",
+      text: "You are invited to the Christmas Service — a special service for Christ’s birth — Friday, December 25, at 5:00 p.m. at Bethel Romanian Church of God, 3105 Carver Road, Modesto, CA 95350. Join us for a time of worship and carols. After service, there will be a time of fellowship. See the website for more details: " + shareUrl
     };
   }
 
