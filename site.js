@@ -22,6 +22,14 @@
     buttons.forEach(function (btn) {
       btn.setAttribute("aria-pressed", btn.getAttribute("data-set-lang") === lang ? "true" : "false");
     });
+
+    var downloadLink = document.querySelector(".download");
+    if (downloadLink) {
+      var source = lang === "ro" ? "flyer-ro.jpg" : "flyer-en.jpg";
+      var name = lang === "ro" ? "invitatie-betel.jpg" : "bethel-invitation.jpg";
+      downloadLink.href = source;
+      downloadLink.download = name;
+    }
   }
 
   document.addEventListener("click", function (event) {
@@ -31,23 +39,6 @@
   });
 
   apply(document.documentElement.dataset.lang === "ro" ? "ro" : "en");
-
-  var flyers = { en: null, ro: null };
-
-  function preloadFlyer(lang) {
-    var source = lang === "ro" ? "flyer-ro.jpg" : "flyer-en.jpg";
-    var name = lang === "ro" ? "invitatie-betel.jpg" : "bethel-invitation.jpg";
-    fetch(source).then(function (res) {
-      if (!res.ok) return null;
-      return res.blob();
-    }).then(function (blob) {
-      if (!blob) return;
-      flyers[lang] = new File([blob], name, { type: "image/jpeg" });
-    }).catch(function () {});
-  }
-
-  preloadFlyer("en");
-  preloadFlyer("ro");
 
   function sharePayload() {
     var lang = document.documentElement.dataset.lang === "ro" ? "ro" : "en";
@@ -165,23 +156,6 @@
     var button = event.target.closest("[data-share]");
     if (!button) return;
     var payload = sharePayload();
-    var file = flyers[payload.lang];
-    var withFlyer = file && navigator.canShare && navigator.canShare({
-      files: [file],
-      title: payload.title,
-      text: payload.text
-    });
-    if (!withFlyer) {
-      shareText(payload, button);
-      return;
-    }
-    navigator.share({
-      files: [file],
-      title: payload.title,
-      text: payload.text
-    }).catch(function (err) {
-      if (err && err.name === "AbortError") return;
-      shareText(payload, button);
-    });
+    shareText(payload, button);
   });
 })();

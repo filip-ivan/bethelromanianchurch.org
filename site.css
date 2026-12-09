@@ -139,12 +139,20 @@ html[data-lang="ro"] .hero .lang [data-set-lang="ro"] {
   padding-bottom: 2.5rem;
 }
 
-.share {
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.85rem;
+  margin-top: 1.35rem;
+}
+
+.share,
+.download {
   -webkit-appearance: none;
   appearance: none;
   display: inline-block;
-  align-self: center;
-  margin-top: 1.35rem;
   min-height: 48px;
   padding: 0.75rem 1.35rem;
   border: 0;
@@ -158,10 +166,12 @@ html[data-lang="ro"] .hero .lang [data-set-lang="ro"] {
   letter-spacing: 0.12em;
   line-height: 1.3;
   text-transform: uppercase;
+  text-decoration: none;
   cursor: pointer;
 }
 
-.share:hover {
+.share:hover,
+.download:hover {
   background: #fff6e0;
   color: #241c16;
 }
