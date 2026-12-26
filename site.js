@@ -23,13 +23,6 @@
       btn.setAttribute("aria-pressed", btn.getAttribute("data-set-lang") === lang ? "true" : "false");
     });
 
-    var downloadLink = document.querySelector(".download");
-    if (downloadLink) {
-      var source = lang === "ro" ? "flyer-ro.jpg" : "flyer-en.jpg";
-      var name = lang === "ro" ? "invitatie-betel.jpg" : "bethel-invitation.jpg";
-      downloadLink.href = source;
-      downloadLink.download = name;
-    }
   }
 
   document.addEventListener("click", function (event) {
@@ -39,51 +32,6 @@
   });
 
   apply(document.documentElement.dataset.lang === "ro" ? "ro" : "en");
-
-  function sharePayload() {
-    var lang = document.documentElement.dataset.lang === "ro" ? "ro" : "en";
-    var shareUrl = "https://bethelromanianchurch.org/" + (lang === "ro" ? "?lang=ro" : "");
-    if (lang === "ro") {
-      return {
-        lang: lang,
-        title: "Seară de cântări creștine",
-        text: "Sunteți invitați la o seară de cântări creștine — o slujbă specială pentru nașterea lui Hristos — vineri 25 decembrie, ora 17:00, la Biserica Penticostală Română Betel, 3105 Carver Road, Modesto, CA 95350. Veniți pentru un timp de închinare și colinde. După slujbă va fi un timp de părtășie. Mai multe detalii: " + shareUrl
-      };
-    }
-    return {
-      lang: lang,
-      title: "Christmas Service",
-      text: "You are invited to the Christmas Service — a special service for Christ’s birth — Friday, December 25, at 5:00 p.m. at Bethel Romanian Church of God, 3105 Carver Road, Modesto, CA 95350. Join us for a time of worship and carols. After service, there will be a time of fellowship. See the website for more details: " + shareUrl
-    };
-  }
-
-  function showCopied(button) {
-    var note = button.parentElement && button.parentElement.querySelector(".share-note");
-    if (note) note.hidden = false;
-  }
-
-  function copyLink(url, button) {
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(url).then(function () {
-        showCopied(button);
-      }).catch(function () {
-        window.prompt(document.documentElement.dataset.lang === "ro" ? "Copiază invitația" : "Copy this invitation", url);
-      });
-      return;
-    }
-    window.prompt(document.documentElement.dataset.lang === "ro" ? "Copiază invitația" : "Copy this invitation", url);
-  }
-
-  function shareText(payload, button) {
-    if (!navigator.share) {
-      copyLink(payload.text, button);
-      return;
-    }
-    navigator.share({ title: payload.title, text: payload.text }).catch(function (err) {
-      if (err && err.name === "AbortError") return;
-      copyLink(payload.text, button);
-    });
-  }
 
   function phoneKind() {
     var ua = navigator.userAgent || "";
@@ -152,10 +100,4 @@
     return "comgooglemaps://?daddr=" + encodeURIComponent(destination) + "&directionsmode=driving";
   }
 
-  document.addEventListener("click", function (event) {
-    var button = event.target.closest("[data-share]");
-    if (!button) return;
-    var payload = sharePayload();
-    shareText(payload, button);
-  });
 })();
