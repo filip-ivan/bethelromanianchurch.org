@@ -16,180 +16,150 @@
       width: 1080px;
       height: 1350px;
       overflow: hidden;
-      background: #0c121c;
+      background: #f7f6f0;
     }
     .flyer {
-      position: relative;
       width: 1080px;
       height: 1350px;
-      color: #f6edd9;
-      background-color: #0c121c;
-      background-image:
-        radial-gradient(1.5px 1.5px at 12% 18%, rgba(255, 248, 230, 0.9) 50%, transparent 52%),
-        radial-gradient(1px 1px at 28% 64%, rgba(255, 248, 230, 0.45) 50%, transparent 52%),
-        radial-gradient(2px 2px at 78% 14%, rgba(255, 236, 196, 0.95) 50%, transparent 52%),
-        radial-gradient(1px 1px at 84% 42%, rgba(255, 248, 230, 0.4) 50%, transparent 52%),
-        radial-gradient(1.5px 1.5px at 90% 72%, rgba(255, 248, 230, 0.7) 50%, transparent 52%),
-        radial-gradient(1px 1px at 18% 84%, rgba(255, 248, 230, 0.55) 50%, transparent 52%),
-        radial-gradient(1px 1px at 46% 88%, rgba(255, 248, 230, 0.35) 50%, transparent 52%),
-        radial-gradient(2px 2px at 8% 40%, rgba(255, 248, 230, 0.65) 50%, transparent 52%),
-        radial-gradient(circle at 50% 18%, rgba(244, 214, 150, 0.1), transparent 16%),
-        radial-gradient(ellipse 110% 42% at 50% 118%, rgba(132, 46, 28, 0.5), transparent 58%),
-        linear-gradient(180deg, #0c121c 0%, #141b28 52%, #1a120f 100%);
       display: flex;
       flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 72px 78px 64px;
-    }
-    .flyer::before {
-      content: "";
-      position: absolute;
-      inset: 28px;
-      border: 2px solid rgba(255, 236, 196, 0.95);
-      box-shadow:
-        0 0 10px rgba(255, 226, 160, 0.95),
-        0 0 28px rgba(228, 194, 122, 0.75),
-        0 0 70px rgba(228, 194, 122, 0.45),
-        inset 0 0 22px rgba(255, 220, 150, 0.45),
-        inset 0 0 80px rgba(228, 194, 122, 0.18);
-      pointer-events: none;
-    }
-    .content {
-      position: relative;
-      z-index: 1;
-      width: 100%;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-    .star {
-      width: 118px;
-      height: 118px;
-      margin-bottom: 10px;
-    }
-    .kicker {
+      color: #25352e;
       font-family: "Flyer Sans", sans-serif;
-      font-size: 20px;
-      font-weight: 650;
-      letter-spacing: 0.12em;
-      line-height: 1.4;
-      text-transform: uppercase;
-      color: #fff6e4;
-      max-width: 820px;
     }
-    .kicker .place {
-      display: block;
+    .top {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      padding: 84px 96px 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 74px;
+      height: 74px;
+      border: 2px solid #aebdb1;
+      border-radius: 50%;
+      font-size: 34px;
+    }
+    .brand-name {
+      font: 600 36px/1.1 "Flyer Serif", serif;
+    }
+    .brand-location {
       margin-top: 6px;
+      color: #596961;
+      font-size: 18px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .copy {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding-bottom: 20px;
+    }
+    .label {
+      color: #526e5d;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin-top: 26px;
+      font: 500 96px/1.06 "Flyer Serif", serif;
+      letter-spacing: -0.025em;
+    }
+    .subtitle {
+      margin-top: 28px;
+      color: #526e5d;
+      font: 500 40px/1.3 "Flyer Serif", serif;
+    }
+    .description {
+      margin-top: 26px;
+      max-width: 820px;
+      color: #596961;
+      font-size: 31px;
+      line-height: 1.55;
+    }
+    .panel {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 56px;
+      align-items: end;
+      padding: 64px 96px 72px;
+      background: #243d35;
+      color: #f8f6ed;
+    }
+    .day {
+      color: #d5dfd1;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
     }
     .num {
       margin-top: 10px;
-      font-family: "Flyer Serif", serif;
-      font-size: 210px;
-      line-height: 0.8;
-      font-weight: 500;
-      letter-spacing: -0.045em;
-      color: #f8f1e2;
-      text-shadow: 0 0 42px rgba(228, 194, 122, 0.35);
+      font: 500 200px/0.86 "Flyer Serif", serif;
+      letter-spacing: -0.04em;
     }
     .month {
-      margin-top: 18px;
-      font-family: "Flyer Sans", sans-serif;
-      font-size: 28px;
-      font-weight: 650;
-      letter-spacing: 0.24em;
-      text-transform: uppercase;
-      color: #fff6e4;
+      margin-top: 14px;
+      font: 500 38px/1.2 "Flyer Serif", serif;
     }
     .clock {
-      margin-top: 14px;
-      font-family: "Flyer Serif", serif;
-      font-size: 42px;
-      color: #fffaf3;
-    }
-    h1 {
-      margin-top: 36px;
-      font-family: "Flyer Serif", serif;
-      font-weight: 500;
-      font-size: 54px;
-      line-height: 1.1;
-      letter-spacing: -0.02em;
-      color: #f8f1e2;
-      max-width: 900px;
-    }
-    .dedicated {
-      margin-top: 18px;
-      font-family: "Flyer Serif", serif;
-      font-style: italic;
-      font-size: 32px;
-      line-height: 1.25;
-      color: #fffaf3;
-      max-width: 820px;
-    }
-    .who {
-      margin-top: 28px;
-      font-family: "Flyer Serif", serif;
-      font-size: 28px;
-      line-height: 1.35;
-      color: #fffaf3;
-      max-width: 840px;
-    }
-    .after {
-      margin-top: 18px;
-      font-family: "Flyer Serif", serif;
-      font-size: 26px;
-      line-height: 1.4;
-      color: #fffaf3;
-      max-width: 840px;
+      padding-top: 26px;
+      border-top: 2px solid rgba(213, 223, 209, 0.35);
+      font: 500 50px/1.2 "Flyer Serif", serif;
     }
     .address {
-      margin-top: 28px;
-      font-family: "Flyer Serif", serif;
-      font-size: 28px;
-      line-height: 1.4;
-      color: #fffaf3;
-    }
-    .follow {
-      margin-top: 30px;
-      font-family: "Flyer Sans", sans-serif;
-      font-size: 18px;
-      font-weight: 650;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: #fff6e4;
+      margin-top: 16px;
+      color: #e2e8de;
+      font-size: 29px;
+      line-height: 1.5;
     }
     .site {
-      margin-top: 12px;
-      font-family: "Flyer Serif", serif;
-      font-size: 28px;
-      color: #fffaf3;
+      margin-top: 28px;
+      color: #d5dfd1;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
     }
   </style>
 </head>
 <body>
   <div class="flyer">
-    <div class="content">
-      <svg class="star" viewBox="0 0 120 120" aria-hidden="true">
-        <defs>
-          <radialGradient id="halo" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stop-color="#fff6dc" stop-opacity="0.95"/>
-            <stop offset="42%" stop-color="#e4c27a" stop-opacity="0.28"/>
-            <stop offset="100%" stop-color="#e4c27a" stop-opacity="0"/>
-          </radialGradient>
-        </defs>
-        <circle cx="60" cy="60" r="58" fill="url(#halo)"/>
-        <path fill="#f4e2b0" d="M60 6 L67.2 50.2 L114 60 L67.2 69.8 L60 114 L52.8 69.8 L6 60 L52.8 50.2 Z"/>
-        <path fill="#fffaf0" d="M60 28 L64.2 55 L92 60 L64.2 65 L60 92 L55.8 65 L28 60 L55.8 55 Z"/>
-      </svg>
-      <p class="kicker">Biserica Penticostală Română Betel<span class="place">din Modesto</span></p>
-      <h1>Biserica Penticostală<br>Română Betel</h1>
-      <p class="dedicated">Închinare duminicală și rugăciune săptămânală</p>
-      <p class="who">Duminică · 10:00 – 12:00</p>
-      <p class="after">Joi · 19:00 – 20:30</p>
-      <p class="address">3105 Carver Road<br>Modesto, CA 95350</p>
-      <p class="follow">Mai multe detalii pe site</p>
-      <p class="site">bethelromanianchurch.org</p>
+    <div class="top">
+      <div class="brand">
+        <span class="brand-mark">✝</span>
+        <div>
+          <p class="brand-name">Biserica Penticostală Română Betel</p>
+          <p class="brand-location">Modesto, California</p>
+        </div>
+      </div>
+      <div class="copy">
+        <p class="label">Slujbă specială</p>
+        <h1>Seară de mulțumire<br>și rugăciune</h1>
+        <p class="subtitle">O slujbă specială la sfârșit de an</p>
+        <p class="description">Veniți să-I mulțumim lui Dumnezeu pentru anul acesta, prin rugăciune și închinare.<br>Să ne pregătim împreună pentru noul an prin rugăciune.</p>
+      </div>
+    </div>
+    <div class="panel">
+      <div>
+        <p class="day">Joi</p>
+        <p class="num">31</p>
+        <p class="month">decembrie 2026</p>
+      </div>
+      <div>
+        <p class="clock">19:00 – 21:00</p>
+        <p class="address">3105 Carver Road<br>Modesto, CA 95350</p>
+        <p class="site">bethelromanianchurch.org</p>
+      </div>
     </div>
   </div>
 </body>
