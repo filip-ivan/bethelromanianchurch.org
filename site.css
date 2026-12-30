@@ -132,6 +132,31 @@ html[data-lang="ro"] .lang [data-set-lang="ro"] {
   line-height: 1.65;
 }
 
+.invitation-verse {
+  max-width: 34rem;
+  margin: 1.35rem 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.invitation-verse p { margin: 0; }
+
+.invitation-verse p:first-child {
+  color: var(--ink);
+  font: italic 500 clamp(1.05rem, 2vw, 1.2rem)/1.55 var(--serif);
+}
+
+.invitation .verse-ref {
+  margin-top: 0.45rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.verse-ref a {
+  color: #526e5d;
+  text-underline-offset: 0.25em;
+}
+
 .actions {
   display: flex;
   flex-wrap: wrap;

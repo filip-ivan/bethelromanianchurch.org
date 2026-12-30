@@ -46,12 +46,12 @@
     if (lang === "ro") {
       return {
         title: "Serviciul divin de Anul Nou",
-        text: "În ultima zi a anului 2026, Biserica Penticostală Română Betel dorește să se adune împreună la serviciul divin de Anul Nou, joi, 31 decembrie, între orele 19:00 și 21:00, la 3105 Carver Road, Modesto, CA 95350. Dorim să ne adunăm împreună, să-I mulțumim lui Dumnezeu pentru anul acesta și să ne pregătim pentru noul an prin rugăciune. Veniți și fiți împreună cu noi. Mai multe detalii: " + shareUrl
+        text: "În ultima zi a anului 2026, Biserica Penticostală Română Betel dorește să se adune împreună la serviciul divin de Anul Nou, joi, 31 decembrie, între orele 19:00 și 21:00, la 3105 Carver Road, Modesto, CA 95350. Dorim să ne adunăm împreună, să-I mulțumim lui Dumnezeu pentru anul acesta și să ne pregătim pentru noul an prin rugăciune. Veniți și fiți împreună cu noi. „Încununezi anul cu bunătățile Tale și pașii Tăi varsă belșugul.” Psalmul 65:11. Mai multe detalii: " + shareUrl
       };
     }
     return {
       title: "New Year’s Eve Service",
-      text: "On the last day of 2026, Bethel Romanian Church of God wants to gather together for the New Year’s Eve Service on Thursday, December 31, from 7:00 to 9:00 p.m., at 3105 Carver Road, Modesto, CA 95350. We want to thank God for this year and prepare for the new year through prayer. Come and be together with us. More details: " + shareUrl
+      text: "On the last day of 2026, Bethel Romanian Church of God wants to gather together for the New Year’s Eve Service on Thursday, December 31, from 7:00 to 9:00 p.m., at 3105 Carver Road, Modesto, CA 95350. We want to thank God for this year and prepare for the new year through prayer. Come and be together with us. “You crown the year with your bounty, and your carts overflow with abundance.” Psalm 65:11. More details: " + shareUrl
     };
   }
 
