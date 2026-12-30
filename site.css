@@ -132,6 +132,20 @@ html[data-lang="ro"] .lang [data-set-lang="ro"] {
   line-height: 1.65;
 }
 
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.75rem;
+  margin-top: 2rem;
+}
+
+.share { border: 0; cursor: pointer; }
+.share:hover { background: #36584b; }
+
+.invitation .share-note { margin-top: 1rem; color: var(--muted); font-size: 0.9rem; }
+.invitation .share-note[hidden] { display: none; }
+
 .invitation-date {
   padding: 2rem 2rem 2.25rem;
   border-radius: 0.2rem;

@@ -25,6 +25,8 @@ On the Romanian side, use the formal **dumneavoastră** address already used on 
 
 Keep facts unchanged: dates, times, addresses, names, and Scripture. Improve tone and grammar only. Use the same voice in `index.html`, titles, and other public text.
 
+Status lines such as “copied” must stay hidden until the matching action succeeds. Show a copied confirmation only after the text is actually copied. If the device opens the native share sheet, do not show a copied message. Never leave a success note visible on page load or after a language switch.
+
 Example request: `add a message that people who just moved to the modesto area should come sunday`
 
 English: `If you have recently moved to the Modesto area, we would be glad to welcome you at Sunday worship.`
