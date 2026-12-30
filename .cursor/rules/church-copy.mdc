@@ -7,11 +7,14 @@ alwaysApply: true
 
 When the user asks to set, add, or change a message, heading, announcement, or other visitor-facing text, treat their wording as the **meaning to convey**. Rewrite it before publishing. Do not paste it word for word unless they explicitly ask for exact wording.
 
+Keep the **spirit** of the message: the intent, warmth, invitation, and every detail the user asked to include. Polishing grammar or tone must not drop, thin out, or replace those points. If the user names a feeling, welcome, occasion, or emphasis, keep it in both languages.
+
 Polish the copy so it is:
 
 - Grammatically correct, with complete sentences, accurate punctuation, and correct Romanian diacritics (`ă`, `â`, `î`, `ș`, `ț`)
 - Clear, warm, and respectful
 - Suitable for a church website: welcoming, calm, and reverent, without slang, marketing hype, or casual speech
+- Faithful to the user's requested spirit and details, even after rewriting
 
 Write both English and Romanian unless the user names a single language. Match meaning across languages; do not translate stiffly. Keep the church’s established names:
 
@@ -21,6 +24,8 @@ Write both English and Romanian unless the user names a single language. Match m
 On the Romanian side, use the formal **dumneavoastră** address already used on the site (`Bine ați venit`, `vă invităm`, `Planificați vizita`). Prefer natural church phrasing such as *serviciu divin*, *seară de rugăciune*, *închinare*, and *vă așteptăm*.
 
 Keep facts unchanged: dates, times, addresses, names, and Scripture. Improve tone and grammar only. Use the same voice in `index.html`, flyers, titles, and other public text.
+
+Status lines such as “copied” must stay hidden until the matching action succeeds. Show a copied confirmation only after the text is actually copied. If the device opens the native share sheet, do not show a copied message. Never leave a success note visible on page load or after a language switch.
 
 Example request: `add a message that people who just moved to the modesto area should come sunday`
 

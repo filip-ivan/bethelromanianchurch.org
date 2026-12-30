@@ -26,8 +26,16 @@
     var downloadLink = document.querySelector(".download");
     if (downloadLink) {
       downloadLink.href = lang === "ro" ? "flyer-ro.jpg" : "flyer-en.jpg";
-      downloadLink.download = lang === "ro" ? "invitatie-betel-anul-nou.jpg" : "bethel-new-year-invitation.jpg";
+      downloadLink.download = lang === "ro" ? "serviciu-betel-anul-nou.jpg" : "bethel-new-year-service.jpg";
     }
+
+    hideCopied();
+  }
+
+  function hideCopied() {
+    document.querySelectorAll(".share-note").forEach(function (note) {
+      note.hidden = true;
+    });
   }
 
   document.addEventListener("click", function (event) {
@@ -43,13 +51,13 @@
     var shareUrl = "https://bethelromanianchurch.org/" + (lang === "ro" ? "?lang=ro" : "");
     if (lang === "ro") {
       return {
-        title: "Seară de mulțumire și rugăciune",
-        text: "Sunteți invitați la o seară de mulțumire și rugăciune — o slujbă specială la sfârșit de an — joi 31 decembrie, între orele 19:00 și 21:00, la Biserica Penticostală Română Betel, 3105 Carver Road, Modesto, CA 95350. Veniți să-I mulțumim lui Dumnezeu pentru anul acesta, prin rugăciune și închinare, și să ne pregătim împreună pentru noul an prin rugăciune. Mai multe detalii: " + shareUrl
+        title: "Serviciul divin de Anul Nou",
+        text: "În ultima zi a anului 2026, Biserica Penticostală Română Betel dorește să se adune la serviciul divin de Anul Nou, joi, 31 decembrie, între orele 19:00 și 21:00, la 3105 Carver Road, Modesto, CA 95350. Dorim să ne adunăm, fie într-un număr mic, fie într-un număr mare, să-I mulțumim lui Dumnezeu pentru anul acesta și să ne pregătim pentru noul an prin rugăciune. Veniți și fiți împreună cu noi. Mai multe detalii: " + shareUrl
       };
     }
     return {
       title: "New Year’s Eve Service",
-      text: "You are invited to the New Year’s Eve Service — a special service of thanksgiving and prayer — Thursday, December 31, from 7:00 to 9:00 p.m. at Bethel Romanian Church of God, 3105 Carver Road, Modesto, CA 95350. Come give thanks to God for this year in prayer and worship, and let us prepare for the new year together through prayer. See the website for more details: " + shareUrl
+      text: "On the last day of 2026, Bethel Romanian Church of God wants to get together for the New Year’s Eve Service, whether in a small number or a large number, on Thursday, December 31, from 7:00 to 9:00 p.m., at 3105 Carver Road, Modesto, CA 95350. We want to thank God for this year and prepare for the new year through prayer. Come and be together with us. More details: " + shareUrl
     };
   }
 
@@ -60,7 +68,7 @@
   }
 
   function copyText(text, button) {
-    var label = document.documentElement.dataset.lang === "ro" ? "Copiază invitația" : "Copy this invitation";
+    var label = document.documentElement.dataset.lang === "ro" ? "Copiați detaliile" : "Copy these details";
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(function () {
         showCopied(button);
@@ -80,7 +88,9 @@
       copyText(payload.text, button);
       return;
     }
-    navigator.share({ title: payload.title, text: payload.text }).catch(function (err) {
+    navigator.share({ title: payload.title, text: payload.text }).then(function () {
+      hideCopied();
+    }).catch(function (err) {
       if (err && err.name === "AbortError") return;
       copyText(payload.text, button);
     });
