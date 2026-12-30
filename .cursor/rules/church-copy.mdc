@@ -23,9 +23,7 @@ Write both English and Romanian unless the user names a single language. Match m
 
 On the Romanian side, use the formal **dumneavoastră** address already used on the site (`Bine ați venit`, `vă invităm`, `Planificați vizita`). Prefer natural church phrasing such as *serviciu divin*, *seară de rugăciune*, *închinare*, and *vă așteptăm*.
 
-Keep facts unchanged: dates, times, addresses, names, and Scripture. Improve tone and grammar only. Use the same voice in `index.html`, flyers, titles, and other public text.
-
-Status lines such as “copied” must stay hidden until the matching action succeeds. Show a copied confirmation only after the text is actually copied. If the device opens the native share sheet, do not show a copied message. Never leave a success note visible on page load or after a language switch.
+Keep facts unchanged: dates, times, addresses, names, and Scripture. Improve tone and grammar only. Use the same voice in `index.html`, titles, and other public text.
 
 Example request: `add a message that people who just moved to the modesto area should come sunday`
 
